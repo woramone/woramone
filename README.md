@@ -17,7 +17,8 @@ Motivated and self-taught cybersecurity enthusiast with a strong interest in inf
 | Incident Response Planning and Execution      | SOC Automation Lab|
 | Case Management with TheHive                  | SOC Automation Lab|
 | Scripting and Automation for Threat Mitigation | SOC Automation Lab| -->
-
+-->
+<!--
 ## Tools
 
 
@@ -51,11 +52,11 @@ Motivated and self-taught cybersecurity enthusiast with a strong interest in inf
 
 
 </div>
-
+<!--
 ## Projects
 - <a href="https://github.com/woramone/Basic-Home-Labs">Basic Home Labs</a>
 - <a href="https://github.com/woramone/Active-Directory-Project">Active Directory Project</a>
-
+<!--
 ## Languages
 -	Thai - Native
 -	English - Cambridge CEFR level B2  
