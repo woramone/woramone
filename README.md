@@ -1,9 +1,11 @@
 # Hello, I'm WORAMONE JIWARA 
 <a href="https://www.linkedin.com/in/woramone-jiwara-5732373a6"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
+<!--
 ## Objective
 
 Motivated and self-taught cybersecurity enthusiast with a strong interest in information security and hands-on learning through self-study and home labs, seeking an entry-level role while continuously building technical skills. 
+
 
 ## Skills
 
@@ -58,3 +60,4 @@ Motivated and self-taught cybersecurity enthusiast with a strong interest in inf
 -	Thai - Native
 -	English - Cambridge CEFR level B2  
 -	Spanish - DELE Nivel A2
+-->
