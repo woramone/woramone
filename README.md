@@ -61,4 +61,4 @@ Motivated and self-taught cybersecurity enthusiast with a strong interest in inf
 -	Thai - Native
 -	English - Cambridge CEFR level B2  
 -	Spanish - DELE Nivel A2
--->
+
