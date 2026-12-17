@@ -1,7 +1,7 @@
 # Hello, I'm WORAMONE JIWARA 
 <a href="https://www.linkedin.com/in/woramone-jiwara-5732373a6"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
-<!--
+
 ## Objective
 
 Motivated and self-taught cybersecurity enthusiast with a strong interest in information security and hands-on learning through self-study and home labs, seeking an entry-level role while continuously building technical skills. 
@@ -17,8 +17,7 @@ Motivated and self-taught cybersecurity enthusiast with a strong interest in inf
 | Incident Response Planning and Execution      | SOC Automation Lab|
 | Case Management with TheHive                  | SOC Automation Lab|
 | Scripting and Automation for Threat Mitigation | SOC Automation Lab| -->
--->
-<!--
+
 ## Tools
 
 
@@ -52,11 +51,11 @@ Motivated and self-taught cybersecurity enthusiast with a strong interest in inf
 
 
 </div>
-<!--
+
 ## Projects
 - <a href="https://github.com/woramone/Basic-Home-Labs">Basic Home Labs</a>
 - <a href="https://github.com/woramone/Active-Directory-Project">Active Directory Project</a>
-<!--
+
 ## Languages
 -	Thai - Native
 -	English - Cambridge CEFR level B2  
